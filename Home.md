@@ -14,6 +14,7 @@ Enabling Auto fill
 9) source ~/.bashrc
 10) export do="--dry-run=client -o yaml"
 11) export kill="--grace-period=0 --force"
+12) kubectl config set-context...
 
 
 
