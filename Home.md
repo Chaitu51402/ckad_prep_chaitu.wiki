@@ -3,7 +3,7 @@ Welcome to the ckad_prep_chaitu wiki!
 
 Enabling Auto fill
 
-1) apt-install bash-completion
+1) apt install bash-completion
 2) source /usr/share/bash-completion/bash_completion
 3) echo 'source <(kubectl completion bash)' >>~/.bashrc
 4) kubectl completion bash >/etc/bash_completion.d/kubectl
