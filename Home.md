@@ -15,6 +15,9 @@ Enabling Auto fill
 10) export do="--dry-run=client -o yaml"
 11) export kill="--grace-period=0 --force"
 12) kubectl config set-context...
+13)set tabstop=2
+14)set shiftwidth=2
+15) set expandtab
 
 
 
