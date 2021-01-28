@@ -24,6 +24,13 @@ Enabling Auto fill
 
 16) set expandtab
 
+17) set number
+
+18) set cursorline
+
+19) set autoindent
+
+
 
 
 
