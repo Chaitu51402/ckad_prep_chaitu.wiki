@@ -31,6 +31,8 @@ Enabling Auto fill
 19) set autoindent
 
 
+20) kubectl explain pods --recursive | grep envFrom -A3
+
 
 
 
